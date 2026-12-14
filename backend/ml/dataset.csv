@@ -1,0 +1,161 @@
+symptoms,condition
+fever|headache|body_pain|chills|fatigue,Influenza
+fever|cough|runny_nose|sore_throat|sneezing,Common Cold
+fever|cough|runny_nose|sore_throat|fatigue,Common Cold
+headache|runny_nose|sneezing|sore_throat,Allergic Rhinitis
+sneezing|runny_nose|itchy_eyes|headache,Allergic Rhinitis
+headache|nausea|dizziness|fatigue,Migraine
+headache|nausea|sensitivity_to_light|dizziness,Migraine
+nausea|vomiting|diarrhea|abdominal_pain,Gastroenteritis
+nausea|vomiting|diarrhea|fever|abdominal_pain,Gastroenteritis
+headache|neck_stiffness|fatigue,Tension Headache
+headache|muscle_pain|eye_strain|fatigue,Tension Headache
+fever|cough|headache|runny_nose|sore_throat|body_pain,Sinusitis
+headache|facial_pain|runny_nose|cough|fever,Sinusitis
+fever|fatigue|body_pain|chills,Viral Fever
+fever|fatigue|headache|body_pain,Viral Fever
+nausea|vomiting|abdominal_pain|diarrhea|loss_of_appetite,Food Poisoning
+nausea|vomiting|diarrhea|abdominal_cramps|fever,Food Poisoning
+cough|shortness_of_breath|chest_pain|fatigue|fever,Bronchitis
+cough|mucus|chest_pain|fatigue|wheezing,Bronchitis
+skin_rash|itching|redness|swelling,Allergic Reaction
+skin_rash|hives|itching|sneezing,Allergic Reaction
+fever|headache|body_pain|chills|fatigue|cough,Influenza
+fever|body_pain|fatigue|sore_throat|chills,Influenza
+sneezing|runny_nose|itchy_eyes|sneezing|skin_rash,Allergic Rhinitis
+headache|nausea|vomiting|sensitivity_to_light|neck_pain,Migraine
+nausea|vomiting|abdominal_pain|fever|chills,Gastroenteritis
+headache|fatigue|muscle_tension|neck_pain,Tension Headache
+fever|headache|runny_nose|facial_pain|cough|loss_of_smell,Sinusitis
+fever|fatigue|chills|loss_of_appetite,Viral Fever
+vomiting|diarrhea|nausea|abdominal_cramps,Food Poisoning
+cough|wheezing|shortness_of_breath|mucus,Bronchitis
+itching|skin_rash|redness|watery_eyes,Allergic Reaction
+fever|sore_throat|cough|runny_nose|fatigue,Common Cold
+headache|chills|fatigue|loss_of_appetite|body_pain,Influenza
+sneezing|itchy_eyes|runny_nose|nasal_congestion,Allergic Rhinitis
+nausea|headache|dizziness|visual_disturbance,Migraine
+abdominal_pain|nausea|vomiting|diarrhea,Gastroenteritis
+headache|eye_strain|neck_stiffness|fatigue,Tension Headache
+nasal_congestion|headache|facial_pain|runny_nose|cough,Sinusitis
+fever|sweating|fatigue|body_pain,Viral Fever
+stomach_cramps|vomiting|diarrhea|nausea,Food Poisoning
+persistent_cough|chest_tightness|fatigue|fever,Bronchitis
+rash|itching|redness|swollen_lips,Allergic Reaction
+fever|runny_nose|cough|sneezing|mild_headache,Common Cold
+body_pain|chills|fever|sweating|headache|fatigue,Influenza
+watery_eyes|sneezing|runny_nose|nasal_congestion,Allergic Rhinitis
+one_sided_headache|nausea|sensitivity_to_light|aura,Migraine
+cramping|diarrhea|vomiting|fever|nausea,Gastroenteritis
+forehead_pain|neck_tension|mild_headache,Tension Headache
+green_mucus|facial_pain|headache|fever|nasal_congestion,Sinusitis
+high_fever|fatigue|weakness|chills,Viral Fever
+bloody_diarrhea|vomiting|abdominal_pain|fever,Food Poisoning
+cough_with_mucus|fever|difficulty_breathing|wheezing,Bronchitis
+swollen_face|hives|itching|redness|skin_rash,Allergic Reaction
+sore_throat|runny_nose|fever|mild_cough,Common Cold
+fever|severe_headache|muscle_aches|fatigue|loss_of_appetite,Influenza
+frequent_sneezing|itchy_nose|runny_nose|postnasal_drip,Allergic Rhinitis
+throbbing_headache|nausea|light_sensitivity|sound_sensitivity,Migraine
+loose_stools|stomach_pain|nausea|weakness,Gastroenteritis
+pressure_headache|fatigue|neck_pain,Tension Headache
+blocked_nose|headache|facial_tenderness|loss_of_smell,Sinusitis
+mild_fever|tiredness|muscle_pain|headache,Viral Fever
+nausea|stomach_cramps|diarrhea|vomiting,Food Poisoning
+dry_cough|chest_discomfort|fatigue|mild_fever,Bronchitis
+anaphylaxis|difficulty_breathing|swelling|skin_rash,Allergic Reaction
+nasal_discharge|sore_throat|sneezing|mild_fever,Common Cold
+chills|high_fever|body_aches|headache|extreme_fatigue,Influenza
+hay_fever|sneezing|itchy_eyes|nasal_congestion,Allergic Rhinitis
+visual_aura|severe_headache|vomiting|photophobia,Migraine
+watery_diarrhea|vomiting|abdominal_cramps|mild_fever,Gastroenteritis
+muscle_tightness|dull_headache|eye_strain|stress,Tension Headache
+nasal_polyps|facial_pain|reduced_smell|headache|congestion,Sinusitis
+body_weakness|chills|fever|fatigue,Viral Fever
+abdominal_pain|nausea|vomiting|diarrhea|weakness,Food Poisoning
+breathlessness|cough|fever|chest_pain|mucus,Bronchitis
+contact_dermatitis|redness|swelling|itching,Allergic Reaction
+congestion|mild_fever|cough|sore_throat|headache,Common Cold
+myalgia|fever|headache|chills|sweating|fatigue,Influenza
+rhinitis|sneezing|itchy_palate|eye_tearing,Allergic Rhinitis
+prodrome|neck_stiffness|headache|nausea|tiredness,Migraine
+enteritis|fever|vomiting|loose_motions|stomach_pain,Gastroenteritis
+tension|headache|band_like_pain|stress|fatigue,Tension Headache
+sinus_pressure|headache|blocked_ears|runny_nose|cough,Sinusitis
+pyrexia|malaise|anorexia|fatigue,Viral Fever
+cramps|purging|vomiting|chills|abdominal_pain,Food Poisoning
+productive_cough|low_grade_fever|chest_tightness|fatigue,Bronchitis
+urticaria|skin_rash|sneezing|runny_nose|itching,Allergic Reaction
+scratchy_throat|runny_nose|sneezing|mild_fever|cough,Common Cold
+influenza_like_illness|fever|myalgia|headache|cough,Influenza
+pollen_allergy|sneezing|congestion|runny_nose,Allergic Rhinitis
+aura|headache|nausea|vomiting|fatigue,Migraine
+traveler_diarrhea|vomiting|fever|abdominal_pain,Gastroenteritis
+stress_headache|neck_tension|shoulder_pain|fatigue,Tension Headache
+maxillary_pain|runny_nose|post_nasal_drip|headache,Sinusitis
+febrile_illness|chills|malaise|headache,Viral Fever
+food_intolerance|vomiting|diarrhea|bloating|abdominal_pain,Food Poisoning
+acute_bronchitis|cough|wheezing|breathlessness|fatigue,Bronchitis
+drug_allergy|rash|swelling|itching|hives,Allergic Reaction
+viral_upper_respiratory|cough|runny_nose|sore_throat|fatigue,Common Cold
+influenza_A|fever|chills|headache|myalgia|fatigue,Influenza
+seasonal_allergy|sneezing|watery_eyes|nasal_congestion|itching,Allergic Rhinitis
+basilar_migraine|headache|dizziness|nausea|visual_changes,Migraine
+viral_gastroenteritis|diarrhea|vomiting|fever|abdominal_pain,Gastroenteritis
+cervicogenic_headache|neck_pain|headache|shoulder_stiffness,Tension Headache
+frontal_sinusitis|forehead_pain|headache|fever|nasal_discharge,Sinusitis
+viral_fever|fever|malaise|fatigue|myalgia,Viral Fever
+bacterial_food_poisoning|vomiting|diarrhea|fever|stomach_cramps,Food Poisoning
+chronic_bronchitis|persistent_cough|mucus|breathlessness|fatigue,Bronchitis
+latex_allergy|skin_rash|swelling|itching|hives,Allergic Reaction
+head_cold|nasal_congestion|cough|sneezing|mild_fever,Common Cold
+pandemic_flu|fever|cough|fatigue|body_pain|chills,Influenza
+perennial_rhinitis|sneezing|runny_nose|nasal_congestion,Allergic Rhinitis
+menstrual_migraine|headache|nausea|fatigue|bloating,Migraine
+rotavirus|diarrhea|vomiting|stomach_pain|fever,Gastroenteritis
+rebound_headache|daily_headache|nausea|fatigue,Tension Headache
+sphenoid_sinusitis|headache|vision_changes|facial_pain|fever,Sinusitis
+dengue_fever|high_fever|severe_headache|body_pain|rash,Viral Fever
+staph_food_poisoning|rapid_vomiting|nausea|diarrhea|stomach_cramps,Food Poisoning
+tracheobronchitis|cough|hoarseness|fever|chest_discomfort,Bronchitis
+insect_sting_allergy|swelling|redness|pain|hives|difficulty_breathing,Allergic Reaction
+rhinovirus|sneezing|sore_throat|runny_nose|cough,Common Cold
+influenza_B|fever|headache|fatigue|cough|muscle_pain,Influenza
+allergic_conjunctivitis|itchy_eyes|watery_eyes|sneezing|runny_nose,Allergic Rhinitis
+hemiplegic_migraine|weakness|headache|aura|nausea,Migraine
+norovirus|sudden_vomiting|diarrhea|stomach_cramps|nausea,Gastroenteritis
+analgesic_overuse_headache|daily_headache|neck_pain|fatigue,Tension Headache
+ethmoid_sinusitis|eye_pain|nasal_congestion|headache|fever,Sinusitis
+chikungunya|fever|joint_pain|rash|muscle_pain|headache,Viral Fever
+e_coli_poisoning|bloody_diarrhea|vomiting|stomach_cramps|fever,Food Poisoning
+acute_exacerbation|severe_cough|breathlessness|mucus|fever,Bronchitis
+food_allergy|hives|swelling|vomiting|skin_rash,Allergic Reaction
+common_cold_adults|blocked_nose|sore_throat|cough|sneezing,Common Cold
+swine_flu|fever|cough|fatigue|sore_throat|chills|headache,Influenza
+dust_mite_allergy|sneezing|runny_nose|itchy_eyes|cough,Allergic Rhinitis
+ocular_migraine|visual_disturbance|headache|nausea,Migraine
+food_poisoning_mild|nausea|stomach_cramps|loose_stools,Food Poisoning
+smokers_bronchitis|chronic_cough|mucus|breathlessness,Bronchitis
+nickel_allergy|contact_rash|itching|redness|swelling,Allergic Reaction
+pediatric_cold|runny_nose|fever|cough|loss_of_appetite,Common Cold
+avian_flu|high_fever|cough|difficulty_breathing|body_pain,Influenza
+mold_allergy|sneezing|cough|watery_eyes|nasal_congestion,Allergic Rhinitis
+silent_migraine|aura|visual_disturbance|dizziness,Migraine
+campylobacter|diarrhea|vomiting|fever|abdominal_pain,Gastroenteritis
+chronic_daily_headache|persistent_headache|neck_stiffness|fatigue,Tension Headache
+pansinusitis|severe_headache|facial_pain|fever|nasal_congestion|cough,Sinusitis
+malaria_like|fever|chills|sweating|headache|nausea,Viral Fever
+salmonella|diarrhea|fever|abdominal_cramps|nausea|vomiting,Food Poisoning
+post_infectious_bronchitis|lingering_cough|fatigue|chest_tightness,Bronchitis
+bee_sting|local_swelling|redness|pain|itching,Allergic Reaction
+cold_with_fatigue|fatigue|runny_nose|sneezing|mild_fever|headache,Common Cold
+flu_with_gi|fever|vomiting|diarrhea|body_pain|chills,Influenza
+cockroach_allergy|sneezing|cough|runny_nose|skin_rash,Allergic Rhinitis
+menstrual_migraine_severe|severe_headache|vomiting|photophobia|neck_pain,Migraine
+viral_gastro_child|vomiting|diarrhea|mild_fever|loss_of_appetite,Gastroenteritis
+tension_type_headache|mild_headache|neck_pain|shoulder_pain,Tension Headache
+recurrent_sinusitis|facial_pain|nasal_congestion|cough|headache|fatigue,Sinusitis
+typhoid_like|sustained_fever|headache|abdominal_pain|loss_of_appetite,Viral Fever
+listeria|fever|muscle_aches|nausea|diarrhea,Food Poisoning
+viral_bronchitis|cough|runny_nose|sore_throat|mild_fever,Bronchitis
+penicillin_allergy|hives|rash|swelling|difficulty_breathing,Allergic Reaction

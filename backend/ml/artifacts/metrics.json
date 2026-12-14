@@ -1,0 +1,100 @@
+{
+  "accuracy": 0.7812,
+  "hamming_loss": 0.2188,
+  "num_features": 202,
+  "num_conditions": 11,
+  "conditions": [
+    "Allergic Reaction",
+    "Allergic Rhinitis",
+    "Bronchitis",
+    "Common Cold",
+    "Food Poisoning",
+    "Gastroenteritis",
+    "Influenza",
+    "Migraine",
+    "Sinusitis",
+    "Tension Headache",
+    "Viral Fever"
+  ],
+  "classification_report": {
+    "Allergic Reaction": {
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.8,
+      "support": 3.0
+    },
+    "Allergic Rhinitis": {
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1-score": 0.8571428571428571,
+      "support": 3.0
+    },
+    "Bronchitis": {
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.8,
+      "support": 3.0
+    },
+    "Common Cold": {
+      "precision": 0.6,
+      "recall": 1.0,
+      "f1-score": 0.75,
+      "support": 3.0
+    },
+    "Food Poisoning": {
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.8,
+      "support": 3.0
+    },
+    "Gastroenteritis": {
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1-score": 0.8,
+      "support": 2.0
+    },
+    "Influenza": {
+      "precision": 0.6,
+      "recall": 1.0,
+      "f1-score": 0.75,
+      "support": 3.0
+    },
+    "Migraine": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "Sinusitis": {
+      "precision": 0.6666666666666666,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.6666666666666666,
+      "support": 3.0
+    },
+    "Tension Headache": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "Viral Fever": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 3.0
+    },
+    "accuracy": 0.78125,
+    "macro avg": {
+      "precision": 0.7530303030303032,
+      "recall": 0.787878787878788,
+      "f1-score": 0.7476190476190477,
+      "support": 32.0
+    },
+    "weighted avg": {
+      "precision": 0.7557291666666667,
+      "recall": 0.78125,
+      "f1-score": 0.7459821428571429,
+      "support": 32.0
+    }
+  }
+}
